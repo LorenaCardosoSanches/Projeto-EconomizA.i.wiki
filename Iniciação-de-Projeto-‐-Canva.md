@@ -1,0 +1,1 @@
+![Canva do Projeto](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/blob/main/EconomizA.I/Gest%C3%A3o%20de%20Software%20-%20Canva.png)
