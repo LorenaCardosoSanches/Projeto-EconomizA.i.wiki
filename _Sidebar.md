@@ -1,7 +1,5 @@
 •┈••✦ [Home](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki) ✦••┈•
 
-***
-
 ◊ ► [ Desenvolvedores ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Desenvolvedores)◄ ◊
 
 ***
