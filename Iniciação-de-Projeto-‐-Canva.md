@@ -1,1 +1,1 @@
-![Canva do Projeto](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/blob/main/Img/Canvas%20Vers%C3%B5es/EconomizaA.I_Canvas_V2.png)
+![Canva do Projeto](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/blob/main/Img/Canvas%20Vers%C3%B5es/EconomizaA.I_Canvas_V3.png)
