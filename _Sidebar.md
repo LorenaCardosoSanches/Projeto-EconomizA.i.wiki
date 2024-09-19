@@ -10,4 +10,5 @@
 
 ***
 
+◊ ►  [ Modelagem ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Fase-de-Modelagem)◄ ◊
 
