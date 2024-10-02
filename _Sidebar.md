@@ -1,4 +1,7 @@
-•┈••✦ [Home](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki) ✦••┈•
+•┈••✦ EconomizA.I ✦••┈•
+
+
+◊ ► [ Home ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki)◄ ◊
 
 ◊ ► [ Desenvolvedores ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Desenvolvedores)◄ ◊
 
