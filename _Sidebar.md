@@ -1,21 +1,29 @@
 •┈••✦ EconomizA.I ✦••┈•
 
 
-◊ ► [ Home ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki)◄ ◊
+◊ [ Home ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki) ◊
 
-◊ ► [ Desenvolvedores ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Desenvolvedores)◄ ◊
-
-***
-
-
-◊ ►  [ Canvas ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Inicia%C3%A7%C3%A3o-de-Projeto-%E2%80%90-Canva)◄ ◊
-
+◊ [ Desenvolvedores ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Desenvolvedores) ◊
 
 ***
 
-◊ ►  [ Modelagem ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Fase-de-Modelagem)◄ ◊
+◊ Fase de Iniciação de Projeto ◊
+
+* [ Canvas ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Inicia%C3%A7%C3%A3o-de-Projeto-%E2%80%90-Canva)
 
 
 ***
 
-◊ ►  [Orçamento e Quadro Kanban ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Plano-de-Projeto:-Or%C3%A7amento-e-Quadro-Kanban)◄ ◊
+◊ Plano de Gestão de Configuração ◊
+
+
+***
+
+
+◊ Fase de Planejamento ◊
+
+* [ As Is / To Be ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Diagramas-%E2%80%90-As-Is---To-Be)
+
+* 
+
+* [Orçamento e Quadro Kanban ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Plano-de-Projeto:-Or%C3%A7amento-e-Quadro-Kanban)
