@@ -26,6 +26,8 @@
 
 ◊ Fase de Planejamento ◊
 
+* [Escopo do Projeto](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Escopo-do-Projeto)
+
 * [ As Is / To Be ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Diagramas-%E2%80%90-As-Is---To-Be)
 
 * 
