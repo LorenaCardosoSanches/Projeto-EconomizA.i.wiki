@@ -59,4 +59,12 @@
 
 * [Regras de Negócio e Requisitos Não Funcionais](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Regras-de-Neg%C3%B3cio-e-Requisitos-N%C3%A3o-Funcionais)
 
+***
+
+◊ Fase de Análise ◊
+
+
+* [ Operações Candidatas e Serviços Candidatos ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Opera%C3%A7%C3%B5es-Candidatas-e-Servi%C3%A7os-Candidatos)
+
+* [ Camadas de Serviços e GAP ]()
 
