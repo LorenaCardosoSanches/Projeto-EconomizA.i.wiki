@@ -66,5 +66,5 @@
 
 * [ Operações Candidatas e Serviços Candidatos ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Opera%C3%A7%C3%B5es-Candidatas-e-Servi%C3%A7os-Candidatos)
 
-* [ Camadas de Serviços e GAP ]()
+* [ Camadas de Serviços e GAP ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Camadas-de-Servi%C3%A7os-e-An%C3%A1lise-de-GAP)
 
