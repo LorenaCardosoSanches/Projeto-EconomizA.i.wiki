@@ -42,8 +42,19 @@
 
 * [ Histórias de Usuário e Backlog ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Escopo-do-Projeto)
 
-* [ As Is / To Be ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Diagramas-%E2%80%90-As-Is---To-Be)
+* [ Estimativas de Complexidade, Esforço e Custo ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Estimar-Complexidade---Esfor%C3%A7o---Custo)
 
-* 
+* [ Riscos do Projeto ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Riscos-de-Projeto)
 
 * [Orçamento e Quadro Kanban ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Plano-de-Projeto:-Or%C3%A7amento-e-Quadro-Kanban)
+
+***
+
+◊ Fase de Modelagem ◊
+
+
+* [ As Is / To Be ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Diagramas-%E2%80%90-As-Is---To-Be)
+
+* [Regras de Negócio e Requisitos Não Funcionais](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Regras-de-Neg%C3%B3cio-e-Requisitos-N%C3%A3o-Funcionais)
+
+* [ ]()
