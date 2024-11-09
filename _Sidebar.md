@@ -32,6 +32,11 @@
 
 ***
 
+◊ Requisitos de Domínio LPS ◊
+
+* [ Requisito de Domínio / Modelo Feature ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Especifica%C3%A7%C3%A3o-de-Requisito-de-Dom%C3%ADnio)
+
+***
 
 ◊ Fase de Planejamento ◊
 
