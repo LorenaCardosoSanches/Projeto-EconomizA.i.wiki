@@ -11,6 +11,14 @@
 
 ***
 
+◊ Definição de Projeto e Pesquisa de Reuso ◊
+
+* [ EconomizA.I ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Projeto-EconomizA.I)
+
+
+***
+
+
 ◊ Fase de Iniciação de Projeto ◊
 
 * [ Canvas ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Inicia%C3%A7%C3%A3o-de-Projeto-%E2%80%90-Canva)
