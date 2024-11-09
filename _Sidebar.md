@@ -46,7 +46,7 @@
 
 * [ Riscos do Projeto ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Riscos-de-Projeto)
 
-* [Orçamento e Quadro Kanban ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Plano-de-Projeto:-Or%C3%A7amento-e-Quadro-Kanban)
+* [Orçamento e Quadro Kanban ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Cronograma-de-Projeto-e-Quadro-Kanban)
 
 ***
 
