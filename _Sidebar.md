@@ -55,6 +55,8 @@
 
 * [ As Is / To Be ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Diagramas-%E2%80%90-As-Is---To-Be)
 
+* [ Casos de Uso e Especificação ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Casos-de-Uso-e-Especifica%C3%A7%C3%A3o)
+
 * [Regras de Negócio e Requisitos Não Funcionais](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Regras-de-Neg%C3%B3cio-e-Requisitos-N%C3%A3o-Funcionais)
 
-* [ ]()
+
