@@ -28,6 +28,7 @@
 
 ◊ Plano de Gestão de Configuração ◊
 
+* [ Itens de Configuração (ICs) ](https://github.com/LorenaCardosoSanches/Projeto-EconomizA.i/wiki/Itens-de-Configura%C3%A7%C3%A3o-(ICs))
 
 ***
 
